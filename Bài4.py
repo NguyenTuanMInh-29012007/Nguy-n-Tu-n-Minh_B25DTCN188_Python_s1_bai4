@@ -18,4 +18,7 @@ heartbeat = int(heartbeat);
 print("---Kết quả chuẩn hóa---");
 print("Mã bệnh nhân: ", patient_id);
 print("Nhiệt độ cơ thể: ", temperature , "độ C");
+print(f"=> Kiểu dữ liệu bệnh nhân ghi nhận: {type(temperature)}");
+
 print("Nhịp tim: ", heartbeat , "nhịp/phút");
+print(f"=> Kiểu dữ liệu bệnh nhân ghi nhận: {type(heartbeat)}");
